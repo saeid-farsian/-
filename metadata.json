@@ -1,0 +1,6 @@
+{
+  "name": "دستیار هوشمند تولید محتوا",
+  "description": "دستیار هوشمند انتخاب نیچ، ایده‌پردازی، طراحی سناریو و تنظیم تقویم محتوایی شبکه‌های اجتماعی",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
